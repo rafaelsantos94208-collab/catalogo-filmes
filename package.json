@@ -1,0 +1,14 @@
+{
+  "name": "catalogo-filmes",
+  "version": "1.0.0",
+  "description": "API de catálogo de filmes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+
+  
+}
